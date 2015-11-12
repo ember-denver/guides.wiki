@@ -9,6 +9,8 @@ The items below are ordered in rough priority, but please choose what interests 
 
 - [new tutorial about Ember](https://github.com/emberjs/guides/pull/801).  Probably easiest to tackle this with folks taking specific pages. The docs team would love the help, but may subject your writing to significant editorial revision. As long as credit via commits isn't your goal, **please**, dive in!  Latest tutorial branch (as of a few days ago) is visible here: http://development.ember-guides.divshot.io/tutorial-v2.2.0/
 
+   - rough outline is discussed here: https://github.com/emberjs/guides/pull/801
+
 - a number of docs tweaks that could be made: https://github.com/emberjs/guides/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22
 
 - complete deprecation notices for 1.13: https://github.com/emberjs/website/issues/2256
