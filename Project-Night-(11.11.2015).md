@@ -1,6 +1,9 @@
 # Ember Open Source Project Night (11/11/2015)
 Welcome!  Please, grab a computer and pitch in!  Feel free to edit, adjust or otherwise change the page below to help as the evening goes on.  As you decide which item you want to work on, please tag the item with your username (and optionally whether you think it's a multi-person project).  That way we can hit the big items and make sure we don't duplicate work.
 
+## Initial thoughts (open for discussion)
+For bigger projects (such as guides), I would suggest we open pull requests against this repo (instead of the main one) so that we can collaborate together without needing pull requests to be merged on the main repo.  Then, once we've done an initial round of changes, Kyle or I will send in a pull request from this repo.  If we need another repo forked under the `ember-denver` user so the same thing can be done, just pipe up :smiley: 
+
 ## Documentation
 The items below are ordered in rough priority, but please choose what interests you:
 
